@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f5f7fb;
+  color: #111827;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  max-width: 1100px;
+  margin: 60px auto 32px;
+  padding: 0 24px;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.calculator {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+  max-width: 440px;
+}
+
+label {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+input,
+select {
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+button {
+  width: 440px;
+  height: 54px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #0b5cff;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0047cc;
+}
+
+#output {
+  max-width: 440px;
+  margin-top: 28px;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.output-card {
+  padding: 24px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  appearance: textfield;
+}
